@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, black, #ffffff);
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button, input, select {
+    margin: 10px;
+    padding: 10px;
+    width: 80%;
+    border: 1px solid #f485de;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #ff1493;
+    color: white;
+    cursor: pointer;
+}
+
+input:focus {
+    border-color: rgb(212, 88, 115);
+    outline: none;
+}
+
+#hoverBox {
+    margin: 15px;
+    padding: 20px;
+    background: rgba(236, 158, 220, 0.781);
+}
